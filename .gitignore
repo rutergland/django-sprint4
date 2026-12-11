@@ -147,6 +147,9 @@ dmypy.json
 
 # папки со статикой и медиа
 media/
+/blogicum/static/css/
 
 sent_emails/
+.venv-python/
+.venv-cache/
 
